@@ -1,1 +1,1 @@
-![alt](https://assets.grok.com/users/f06132ec-2d49-4c84-a2a0-174465d10dcb/generated/0c2f9b47-22ba-4ee3-9a0e-cf29d1fe4a14/preview_image.jpg?cache=1)
+![alt](https://grok.com/imagine/post/ee6d4fd1-d878-4d4e-a4d7-f123d89268c4?source=post-page&platform=web)
