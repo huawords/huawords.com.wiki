@@ -1,1 +1,1 @@
-Welcome to the huawords.com wiki!
+欢迎来到华语通文的wiki
