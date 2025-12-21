@@ -1,1 +1,2 @@
-![alt](https://github.com/huawords/huawords.com/blob/9e25ef3fda9d5beddd3cf2268f0b5e7c41fc2090/source/media/image/5g.png)
+[一种结构化驱动的语言](url)
+[通天塔和它的阶梯就摆在人类面前](url)
