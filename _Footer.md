@@ -1,6 +1,6 @@
 [一种结构化驱动的语言](https://github.com/huawords/huawords.com/wiki/%E4%B8%80%E7%A7%8D%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%9F%E4%B8%80%E8%AF%AD%E8%A8%80%E7%9A%84%E6%9E%84%E6%83%B3)
 
-[通天塔和它的阶梯就摆在人类面前](url)
+[通天塔和它的阶梯就摆在人类面前](https://github.com/huawords/huawords.com/wiki/%E5%85%B6%E5%AE%9E%EF%BC%8C%E9%80%9A%E5%A4%A9%E5%A1%94%E5%92%8C%E5%AE%83%E7%9A%84%E9%98%B6%E6%A2%AF%E4%B8%80%E7%9B%B4%E5%B0%B1%E6%91%86%E5%9C%A8%E4%BA%BA%E7%B1%BB%E9%9D%A2%E5%89%8D%E3%80%82)
 
 [业务与技术——角色定位对心智的影响](https://github.com/huawords/huawords.com/wiki/%E4%B8%9A%E5%8A%A1%E4%B8%8E%E6%8A%80%E6%9C%AF%EF%BC%9A%E8%A7%92%E8%89%B2%E5%AE%9A%E4%BD%8D%E5%AF%B9%E5%BF%83%E6%99%BA%E7%9A%84%E5%BD%B1%E5%93%8D)
 
