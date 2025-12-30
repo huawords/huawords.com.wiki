@@ -6,5 +6,4 @@
 
 [当语言不再来自信仰，产品就失去了精神承重结构](https://github.com/huawords/huawords.com/wiki/%E5%BD%93%E8%AF%AD%E8%A8%80%E4%B8%8D%E5%86%8D%E6%9D%A5%E8%87%AA%E4%BF%A1%E4%BB%B0%EF%BC%8C%E4%BA%A7%E5%93%81%E5%B0%B1%E5%A4%B1%E5%8E%BB%E4%BA%86%E7%B2%BE%E7%A5%9E%E6%89%BF%E9%87%8D%E7%BB%93%E6%9E%84)
 
-[信仰、价值与规则的失衡问题]
-(https://github.com/huawords/huawords.com/wiki/%E4%BF%A1%E4%BB%B0%E3%80%81%E4%BB%B7%E5%80%BC%E4%B8%8E%E8%A7%84%E5%88%99%E7%9A%84%E5%A4%B1%E8%A1%A1%E9%97%AE%E9%A2%98)
+[信仰、价值与规则的失衡问题](https://github.com/huawords/huawords.com/wiki/%E4%BF%A1%E4%BB%B0%E3%80%81%E4%BB%B7%E5%80%BC%E4%B8%8E%E8%A7%84%E5%88%99%E7%9A%84%E5%A4%B1%E8%A1%A1%E9%97%AE%E9%A2%98)
