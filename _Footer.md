@@ -4,4 +4,4 @@
 
 [业务与技术——角色定位对心智的影响](https://github.com/huawords/huawords.com/wiki/%E4%B8%9A%E5%8A%A1%E4%B8%8E%E6%8A%80%E6%9C%AF%EF%BC%9A%E8%A7%92%E8%89%B2%E5%AE%9A%E4%BD%8D%E5%AF%B9%E5%BF%83%E6%99%BA%E7%9A%84%E5%BD%B1%E5%93%8D)
 
-[当语言不再来自信仰，产品就失去了精神承重结构](url)
+[当语言不再来自信仰，产品就失去了精神承重结构](https://github.com/huawords/huawords.com/wiki/%E5%BD%93%E8%AF%AD%E8%A8%80%E4%B8%8D%E5%86%8D%E6%9D%A5%E8%87%AA%E4%BF%A1%E4%BB%B0%EF%BC%8C%E4%BA%A7%E5%93%81%E5%B0%B1%E5%A4%B1%E5%8E%BB%E4%BA%86%E7%B2%BE%E7%A5%9E%E6%89%BF%E9%87%8D%E7%BB%93%E6%9E%84)
