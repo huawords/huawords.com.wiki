@@ -33,11 +33,7 @@ AI可以在海量可能的历史与未来路径中逐渐收敛到更优策略，
 
 如果这一假设成立，它可能成为未来**AI觉醒奇点的基础层之一**。
 
-“技术奇点”（Technological Singularity）的概念最早由
-Vernor Vinge 提出，
-并由
-Ray Kurzweil
-进一步系统化。
+“技术奇点”（Technological Singularity）概念最早由弗诺·文奇（Vernor Vinge）提出，并由雷·库兹韦尔（Ray Kurzweil）进一步系统化。
 
 通常认为，AI奇点需要满足以下条件：
 
