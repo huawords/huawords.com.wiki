@@ -1,1 +1,1 @@
-Welcome to the huawords.com wiki!
+# **与死亡对话**
